@@ -1,0 +1,175 @@
+
+{% extends 'base.html' %}
+
+{% block title %}
+JobsvaiPortal - Find Your Dream Job
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="bg-navy text-white">
+
+    <div class="max-w-7xl mx-auto px-6 py-24 text-center">
+
+        <p class="text-amber font-semibold mb-4">
+            YOUR CAREER STARTS HERE
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold">
+            Find Your Dream Job
+            <span class="text-teal">Today</span>
+        </h1>
+
+        <p class="text-gray-300 text-lg mt-6">
+            Discover thousands of job opportunities
+            and connect with the best companies.
+        </p>
+
+        <!-- Search Form -->
+        <form method="get" action="#jobs"
+              class="bg-white rounded-xl p-3 mt-10 max-w-3xl mx-auto flex flex-col md:flex-row gap-3">
+
+            <input type="text" name="keyword"
+                placeholder="Job title or keyword"
+                class="flex-1 p-3 text-gray-800 outline-none">
+
+            <input type="text" name="location"
+                placeholder="Enter location"
+                class="flex-1 p-3 text-gray-800 outline-none">
+
+            <button type="submit"
+                class="bg-teal text-white px-8 py-3 rounded-lg font-semibold">
+                Search Jobs
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<!-- Statistics -->
+<section class="max-w-7xl mx-auto px-6 py-14">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h2 class="text-3xl font-bold text-navy">1000+</h2>
+            <p class="text-gray-600 mt-2">Available Jobs</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h2 class="text-3xl font-bold text-teal">500+</h2>
+            <p class="text-gray-600 mt-2">Registered Companies</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-xl shadow">
+            <h2 class="text-3xl font-bold text-amber">2000+</h2>
+            <p class="text-gray-600 mt-2">Successful Candidates</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Featured Jobs -->
+<section id="jobs" class="max-w-7xl mx-auto px-6 py-12">
+
+    <h2 class="text-3xl font-bold text-navy mb-3">
+        Featured Jobs
+    </h2>
+
+    <p class="text-gray-500 mb-8">
+        Explore the latest career opportunities.
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Job 1 -->
+        <div class="bg-white p-6 rounded-xl shadow">
+            <span class="text-teal font-semibold">Full Time</span>
+
+            <h3 class="text-xl font-bold text-navy mt-4">
+                Python Developer
+            </h3>
+
+            <p class="text-gray-500 mt-2">Tech Solutions</p>
+            <p class="mt-4 text-gray-600">Ahmedabad</p>
+            <p class="mt-2 text-gray-600">₹4 - 6 LPA</p>
+
+            <a href="#jobs"
+               class="block text-center bg-navy text-white py-3 rounded-lg mt-6">
+                Apply Now
+            </a>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="bg-white p-6 rounded-xl shadow">
+            <span class="text-amber font-semibold">Part Time</span>
+
+            <h3 class="text-xl font-bold text-navy mt-4">
+                UI/UX Designer
+            </h3>
+
+            <p class="text-gray-500 mt-2">Creative Studio</p>
+            <p class="mt-4 text-gray-600">Surat</p>
+            <p class="mt-2 text-gray-600">₹3 - 5 LPA</p>
+
+            <a href="#jobs"
+               class="block text-center bg-navy text-white py-3 rounded-lg mt-6">
+                Apply Now
+            </a>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="bg-white p-6 rounded-xl shadow">
+            <span class="text-teal font-semibold">Full Time</span>
+
+            <h3 class="text-xl font-bold text-navy mt-4">
+                Data Analyst
+            </h3>
+
+            <p class="text-gray-500 mt-2">Digital Company</p>
+            <p class="mt-4 text-gray-600">Ahmedabad</p>
+            <p class="mt-2 text-gray-600">₹5 - 7 LPA</p>
+
+            <a href="#jobs"
+               class="block text-center bg-navy text-white py-3 rounded-lg mt-6">
+                Apply Now
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="bg-white py-16">
+
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+        <h2 class="text-3xl font-bold text-navy">
+            Why Choose JobsvaiPortal?
+        </h2>
+
+        <p class="text-gray-600 mt-5 leading-8">
+            JobsvaiPortal helps job seekers find suitable
+            opportunities and helps employers connect
+            with talented candidates.
+        </p>
+
+    </div>
+</section>
+
+<!-- Companies Section -->
+<section id="companies" class="py-12 text-center">
+
+    <h2 class="text-3xl font-bold text-navy">
+        Find Your Future Company
+    </h2>
+
+    <p class="text-gray-600 mt-3">
+        Connect with companies and discover new opportunities.
+    </p>
+
+</section>
+
+{% endblock %}

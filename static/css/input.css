@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Scan HTML templates */
+@source "../../templates";
+@source "../../apps";
+
+/* JobsvaiPortal colors */
+@theme {
+    --color-navy: #1E3A8A;
+    --color-teal: #0D9488;
+    --color-amber: #D97706;
+}
