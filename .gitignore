@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+venv/
+
+# Private credentials
+.env
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local database
+db.sqlite3
+
+# Node packages
+node_modules/
+
+# Django generated files
+staticfiles/
+
+# VS Code settings
+.vscode/
